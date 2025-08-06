@@ -5,7 +5,7 @@ Battery notification (low and full) for [Awesome window manager](https://awesome
 ## Version 
 
 ```bash
-awesome --version
+$ awesome --version
 awesome v4.3 (Too long)
  • Compiled against Lua 5.3.6 (running with Lua 5.3)
  • D-Bus support: ✔
